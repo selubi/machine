@@ -16,7 +16,7 @@
       userSettings = {
         "editor.formatOnSave" = true;
         "editor.mouseWheelZoom" = true;
-        "editor.fontFamily" = "'FiraCode Nerd Font Mono', monospace";
+        "editor.fontFamily" = "'FiraCode Nerd Font Mono', 'Noto Sans Mono CJK JP', monospace";
         "editor.fontLigatures" = true;
         "git.confirmSync" = false;
         "explorer.confirmDragAndDrop" = false;
